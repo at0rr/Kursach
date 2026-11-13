@@ -1,0 +1,3 @@
+VCD info: dumpfile bull_cow_calc.vcd opened for output.
+PASS RTL: 75592 vectors
+tests/tb_bull_cow_calc.v:81: $finish called at 75592000 (1ps)
