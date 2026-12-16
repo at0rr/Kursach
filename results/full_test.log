@@ -1,0 +1,14 @@
+PASS ISA, R0, RAM isolation and accelerator writeback
+PASS invalid opcode halts with fault
+PASS manual and assembler sieve ROMs match word for word
+PASS sieve N=30 primes=10 cycles=1405
+Prime numbers: 2 3 5 7 11 13 17 19 23 29
+PASS assembled sieve for all N=1..30, input and end marker intact
+PASS assembler: known encodings, labels, MOV, .equ, diagnostics
+PASS PWM: 0/16=0.00%, 1/16=6.23%, 8/16=50.03%, 9/16=56.26%, 16/16=100.00%; one event per key, both limits, 16-bit TICK wrap
+PASS RTL: 75592 vectors
+PASS score benchmark 1122/1212: software=472 cycles, accelerator=18 cycles (26.2x)
+PASS Mastermind: keyboard handshake, input editing, correct score, victory and replay.
+Seed 1 examples: 0000 -> 0 bulls, 0 cows; 1111 -> 2 bulls, 0 cows; 1122 -> 2 bulls, 0 cows.
+PASS bridge stress: 100 rounds, 1000 wrong guesses and 100 wins
+PASS requested checks (all)

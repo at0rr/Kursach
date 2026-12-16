@@ -1,0 +1,6 @@
+read_verilog -Irtl rtl/alu.v rtl/register_file.v rtl/program_counter.v rtl/control_unit.v
+read_verilog -Irtl rtl/cpu_core.v rtl/memory_top.v rtl/mmio.v rtl/bull_cow_calc.v rtl/soc_top.v synth/fpga_top.v
+synth_ice40 -noabc -top fpga_top -json build/synth/netlist.json
+check -assert
+select -assert-none t:SB_LATCH t:$_DLATCH_*
+stat

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1550" height="920" viewBox="0 0 1550 920">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="43" y="22" width="630" height="114" fill="#edf2f7" stroke="#263645" stroke-width="3"/>
+<text x="358.0" y="67.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#171d25">Прошивки ASM и ручной код</text>
+<text x="358.0" y="107.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="normal" fill="#171d25">Ассемблер Python → образ ROM</text>
+<rect x="875" y="22" width="631" height="114" fill="#edf2f7" stroke="#263645" stroke-width="3"/>
+<text x="1190.5" y="67.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#171d25">Терминал ПК</text>
+<text x="1190.5" y="107.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="normal" fill="#171d25">Клавиши и отображение сигналов</text>
+<rect x="43" y="185" width="1463" height="695" fill="white" stroke="#263645" stroke-width="3"/>
+<text x="65" y="228.3" text-anchor="start" font-family="Arial, sans-serif" font-size="35" font-weight="bold" fill="#171d25">soc_top</text>
+<rect x="85" y="294" width="335" height="120" fill="#edf2f7" stroke="#263645" stroke-width="3"/>
+<text x="252.5" y="342.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#171d25">Память команд</text>
+<text x="252.5" y="381.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="normal" fill="#171d25">ROM 1024 × 32</text>
+<rect x="475" y="273" width="989" height="245" fill="#f8fafc" stroke="#263645" stroke-width="3"/>
+<text x="972" y="306.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#171d25">cpu_core</text>
+<rect x="503" y="341" width="177" height="98" fill="#edf2f7" stroke="#263645" stroke-width="3"/>
+<text x="591.5" y="379.72" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#171d25">PC и IR</text>
+<text x="591.5" y="413.72" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="normal" fill="#171d25">Выборка</text>
+<rect x="700" y="341" width="230" height="98" fill="#edf2f7" stroke="#263645" stroke-width="3"/>
+<text x="815.0" y="379.72" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#171d25">Управление</text>
+<text x="815.0" y="413.72" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="normal" fill="#171d25">FETCH / EXEC / WB</text>
+<rect x="950" y="341" width="217" height="98" fill="#edf2f7" stroke="#263645" stroke-width="3"/>
+<text x="1058.5" y="379.72" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#171d25">Регистры и АЛУ</text>
+<text x="1058.5" y="413.72" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="normal" fill="#171d25">16 × 16 бит</text>
+<rect x="1190" y="341" width="245" height="98" fill="#e9e9ee" stroke="#263645" stroke-width="3"/>
+<text x="1312.5" y="379.72" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#171d25">BULL_COW_CALC</text>
+<text x="1312.5" y="413.72" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="normal" fill="#171d25">Два счётчика</text>
+<polyline points="420,371 503,371" fill="none" stroke="#263645" stroke-width="4"/>
+<polygon points="503,371 487.0,364.0 487.0,378.0" fill="#263645"/>
+<polygon points="420,371 436.0,378.0 436.0,364.0" fill="#263645"/>
+<polyline points="680,390 700,390" fill="none" stroke="#263645" stroke-width="4"/>
+<polygon points="700,390 684.0,383.0 684.0,397.0" fill="#263645"/>
+<polyline points="930,390 950,390" fill="none" stroke="#263645" stroke-width="4"/>
+<polygon points="950,390 934.0,383.0 934.0,397.0" fill="#263645"/>
+<polyline points="1167,390 1190,390" fill="none" stroke="#263645" stroke-width="4"/>
+<polygon points="1190,390 1174.0,383.0 1174.0,397.0" fill="#263645"/>
+<polyline points="1315,439 1315,474 1058,474 1058,439" fill="none" stroke="#263645" stroke-width="4"/>
+<polygon points="1058,439 1051.0,455.0 1065.0,455.0" fill="#263645"/>
+<text x="1184" y="497.16" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="normal" fill="#171d25">Запись результата</text>
+<polyline points="250,136 250,294" fill="none" stroke="#263645" stroke-width="4"/>
+<polygon points="250,294 257.0,278.0 243.0,278.0" fill="#263645"/>
+<rect x="85" y="602" width="1379" height="69" fill="#edf2f7" stroke="#263645" stroke-width="3"/>
+<text x="774.5" y="644.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#171d25">Шина данных и адреса по 16 бит, сигналы rd, wr, ready</text>
+<polyline points="975,518 975,602" fill="none" stroke="#263645" stroke-width="4"/>
+<polygon points="975,602 982.0,586.0 968.0,586.0" fill="#263645"/>
+<polygon points="975,518 968.0,534.0 982.0,534.0" fill="#263645"/>
+<rect x="85" y="742" width="390" height="102" fill="#edf2f7" stroke="#263645" stroke-width="3"/>
+<text x="280.0" y="782.06" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#171d25">Память данных</text>
+<text x="280.0" y="819.06" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="normal" fill="#171d25">RAM 256 × 16</text>
+<rect x="596" y="742" width="420" height="102" fill="#edf2f7" stroke="#263645" stroke-width="3"/>
+<text x="806.0" y="782.06" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#171d25">Декодер MMIO</text>
+<text x="806.0" y="819.06" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="normal" fill="#171d25">0xF000–0xF0FF</text>
+<rect x="1104" y="742" width="337" height="102" fill="#edf2f7" stroke="#263645" stroke-width="3"/>
+<text x="1272.5" y="782.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="bold" fill="#171d25">Периферия</text>
+<text x="1272.5" y="817.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="normal" fill="#171d25">Клавиши, TICK, LED, SEG</text>
+<polyline points="280,671 280,742" fill="none" stroke="#263645" stroke-width="4"/>
+<polygon points="280,742 287.0,726.0 273.0,726.0" fill="#263645"/>
+<polygon points="280,671 273.0,687.0 287.0,687.0" fill="#263645"/>
+<polyline points="806,671 806,742" fill="none" stroke="#263645" stroke-width="4"/>
+<polygon points="806,742 813.0,726.0 799.0,726.0" fill="#263645"/>
+<polygon points="806,671 799.0,687.0 813.0,687.0" fill="#263645"/>
+<polyline points="1016,793 1104,793" fill="none" stroke="#263645" stroke-width="4"/>
+<polygon points="1104,793 1088.0,786.0 1088.0,800.0" fill="#263645"/>
+<polygon points="1016,793 1032.0,800.0 1032.0,786.0" fill="#263645"/>
+<polyline points="1466,136 1484,136 1484,792 1441,792" fill="none" stroke="#263645" stroke-width="4"/>
+<polygon points="1441,792 1457.0,799.0 1457.0,785.0" fill="#263645"/>
+<polygon points="1466,136 1482.0,143.0 1482.0,129.0" fill="#263645"/>
+<text x="1210" y="166.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="normal" fill="#171d25">Мост Python ↔ Icarus Verilog</text>
+<text x="85" y="910.94" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="normal" fill="#171d25">Хранение состояния синхронное. ROM и RAM выбираются раздельно.</text>
+</svg>
